@@ -21,7 +21,6 @@ const goDown = () => {
 };
 
 const startAnimation = () => {
-  console.log("oi eu funcionei");
   document.querySelectorAll('.animated-balls').forEach(el => {
       el.classList.remove('scale-in-fade');
       void el.offsetWidth;
@@ -108,7 +107,7 @@ export default function WhoAmI({ id }) {
             </div>
             <div>
               <img
-                className="z-11 hover:brightness-95 transition-all duration-300 -left-60 top-[14%] scale-[0.55] absolute rounded-full"
+                className="z-11 hover:brightness-95 transition-all duration-300 -left-60 top-[16%] scale-[0.55] absolute rounded-full"
                 src={theoImage}></img>
             </div>
           </div>
@@ -131,7 +130,7 @@ export default function WhoAmI({ id }) {
         </div>
         <div
           onClick={goDown}
-          className="absolute animate-bounce top-[50rem] left-1/2 cursor-pointer hover:scale-105">
+          className="absolute animate-bounce top-[65rem] left-1/2 cursor-pointer hover:scale-105">
           <KeyboardArrowDownIcon
             sx={{ color: "var(--coral-pink)", fontSize: "5rem" }}
           />
@@ -180,13 +179,6 @@ export default function WhoAmI({ id }) {
             </p>
           </div>
         </div>
-        </div>
-        <div
-          onClick={goDown}
-          className="absolute animate-bounce top-[60rem] left-1/2 transform -translate-x-1/2 cursor-pointer hover:scale-105">
-          <KeyboardArrowDownIcon
-            sx={{ color: "var(--coral-pink)", fontSize: "5rem" }}
-          />
         </div>
         </MediaQuery>
 

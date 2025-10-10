@@ -4,7 +4,8 @@ import CenteredAsterisk from "../../../Components/CenteredBlueAsterisk/CenteredB
 import Ball from "../../Ball/Ball.jsx";
 import KeyboardArrowDownIcon from "@mui/icons-material/KeyboardArrowDown";
 import MediaQuery from "react-responsive";
-import gameImage from '../../../assets/imgs/game2.png';
+import gameImage from '../../../assets/imgs/game2.gif';
+import anouncement from '../../../assets/imgs/comingsoon.jpg'
 import "./DevLog.css";
 
 const goDown = () => {
@@ -32,7 +33,7 @@ const startAnimation = () => {
 export default function DevLog({ id }) {
   return (
     <section id={id} className="bg-gray-100 w-full relative">
-      <MediaQuery minWidth = {1920}>
+      <MediaQuery minWidth = {1281}>
         <div onMouseOver = {startAnimation} className="flex flex-row w-full h-full">
           <div className="relative w-1/2">
             <div className="">
@@ -73,7 +74,7 @@ export default function DevLog({ id }) {
                 target="_blank"
                 rel="noopener noreferrer">
                 <img
-                  src="https://img.youtube.com/vi/-Bs6EO_Co7Q/hqdefault.jpg"
+                  src={anouncement}
                   alt="Clique para assistir ao vídeo no YouTube"
                   className="w-full max-w-lg aspect-video object-cover rounded-4xl shadow-lg 
                  transition-transform duration-300 hover:scale-105 hover:brightness-110 
@@ -131,7 +132,7 @@ export default function DevLog({ id }) {
                 target="_blank"
                 rel="noopener noreferrer">
                 <img
-                  src="https://img.youtube.com/vi/-Bs6EO_Co7Q/hqdefault.jpg"
+                  src={anouncement}
                   alt="Clique para assistir ao vídeo no YouTube"
                   className="w-full max-w-lg aspect-video object-cover rounded-4xl shadow-lg 
                  transition-transform duration-300 hover:scale-105 hover:brightness-110 
@@ -156,7 +157,7 @@ export default function DevLog({ id }) {
               target="_blank"
               rel="noopener noreferrer">
               <img
-                src="https://img.youtube.com/vi/-Bs6EO_Co7Q/hqdefault.jpg"
+                src={anouncement}
                 alt="Clique para assistir ao vídeo no YouTube"
                 className="w-[40rem] sm:w-[40rem] md:w-[45rem] h-96 object-cover video rounded-4xl shadow-lg"
               />
@@ -178,7 +179,7 @@ export default function DevLog({ id }) {
               target="_blank"
               rel="noopener noreferrer">
               <img
-                src="https://img.youtube.com/vi/-Bs6EO_Co7Q/hqdefault.jpg"
+                src={anouncement}
                 alt="Clique para assistir ao vídeo no YouTube"
                 className="w-auto h-auto object-cover video rounded-4xl shadow-lg"
               />
