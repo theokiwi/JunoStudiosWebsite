@@ -1,12 +1,6 @@
 # Juno Studios Website
 
-Primeira iteração do site da empresa de jogos JunoStudios.
-
-<div align="center">
-
-**[Acesse o site ao vivo](https://juno-studios.vercel.app/)**
-
-</div>
+Primeira iteração do site da empresa de jogos JunoStudios. **[Acesse o site ao vivo!](https://juno-studios.vercel.app/)**
 
 ## 🚀 Sobre o Projeto
 
@@ -14,7 +8,7 @@ Este projeto (além de ter sido meu primeiro projeto em React) é a página web 
 
 ## 🖼️ Imagem do Projeto
 
-![Screenshot da hero do site Juno Studios](./assets/screenshot.png)
+<img width="1909" height="976" alt="JunoStudios" src="https://github.com/user-attachments/assets/c60cf8b1-3b12-445e-b9a0-d8e14fe9f52e" />
 
 
 ## 💻 Tech Stack
