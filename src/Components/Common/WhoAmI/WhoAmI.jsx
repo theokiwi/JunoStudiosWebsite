@@ -59,7 +59,8 @@ export default function WhoAmI({ id }) {
             <div>
               <img
                 className="z-11 hover:brightness-95 transition-all duration-300 -left-60 top-[22%] scale-[0.55] absolute rounded-full"
-                src={theoImage}></img>
+                src={theoImage}
+                alt="Theo"></img>
             </div>
           </div>
 
@@ -108,7 +109,8 @@ export default function WhoAmI({ id }) {
             <div>
               <img
                 className="z-11 hover:brightness-95 transition-all duration-300 -left-60 top-[16%] scale-[0.55] absolute rounded-full"
-                src={theoImage}></img>
+                src={theoImage}
+                alt="Theo"></img>
             </div>
           </div>
 
@@ -130,7 +132,7 @@ export default function WhoAmI({ id }) {
         </div>
         <div
           onClick={goDown}
-          className="absolute animate-bounce top-[65rem] left-1/2 cursor-pointer hover:scale-105">
+          className="absolute animate-bounce bottom-4 left-1/2 cursor-pointer hover:scale-105">
           <KeyboardArrowDownIcon
             sx={{ color: "var(--coral-pink)", fontSize: "5rem" }}
           />
@@ -162,7 +164,8 @@ export default function WhoAmI({ id }) {
             <div>
               <img
                 className="z-11 hover:brightness-95 transition-all duration-300 left-1/2 transform -translate-x-1/2 top-0 scale-[0.4] absolute rounded-full"
-                src={theoImage}></img>
+                src={theoImage}
+                alt="Theo"></img>
             </div>
           </div>
           </div>
@@ -182,7 +185,7 @@ export default function WhoAmI({ id }) {
         </div>
         </MediaQuery>
 
-        <MediaQuery minWidth = {390} maxWidth = {759}>
+        <MediaQuery maxWidth={759}>
         <div onMouseOver = {startAnimation} className="flex flex-row w-full h-full">
           <div className="relative w-full">
             <div className="absolute scale-80 top-[0rem] left-1/2 transform -translate-x-1/2 h-auto">
@@ -207,7 +210,8 @@ export default function WhoAmI({ id }) {
             <div>
               <img
                 className="z-11 hover:brightness-95 transition-all duration-300 left-1/2 transform -translate-x-1/2 top-0 scale-[0.4] absolute rounded-full"
-                src={theoImage}></img>
+                src={theoImage}
+                alt="Theo"></img>
             </div>
             </div>
           </div>

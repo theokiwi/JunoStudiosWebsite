@@ -1,28 +1,12 @@
 import React from "react";
 import Asterisk from "../../../Components/BlueAsterisk/BlueAsterisk.jsx";
-import CenteredAsterisk from "../../../Components/CenteredBlueAsterisk/CenteredBlueAsterisk.jsx";
 import Ball from "../../Ball/Ball.jsx";
-import KeyboardArrowDownIcon from "@mui/icons-material/KeyboardArrowDown";
 import MediaQuery from "react-responsive";
-import gameImage from '../../../assets/imgs/game2.gif';
+import gameImage from '../../../assets/imgs/game2.webp';
 import anouncement from '../../../assets/imgs/comingsoon.jpg'
 import "./DevLog.css";
 
-const goDown = () => {
-  const nextSection = document.getElementById("GoToItchIo");
-
-  if (nextSection) {
-    nextSection.scrollIntoView({
-      behavior: "smooth",
-      block: "start",
-    });
-  } else {
-    console.warn("Elemento com id 'GoToItchIo' não encontrado para rolagem.");
-  }
-};
-
 const startAnimation = () => {
-  console.log("oi eu funcionei");
   document.querySelectorAll(".animated-balls").forEach((el) => {
     el.classList.remove("scale-in-fade");
     void el.offsetWidth;
@@ -33,7 +17,7 @@ const startAnimation = () => {
 export default function DevLog({ id }) {
   return (
     <section id={id} className="bg-gray-100 w-full relative">
-      <MediaQuery minWidth = {1281}>
+      <MediaQuery minWidth={1501}>
         <div onMouseOver = {startAnimation} className="flex flex-row w-full h-full">
           <div className="relative w-1/2">
             <div className="">
@@ -59,7 +43,9 @@ export default function DevLog({ id }) {
             <div>
               <img
                 className="z-11 w-48 h-48 hover:brightness-95 transition-all -left-3 duration-300 top-[41%] scale-[1.8] absolute rounded-full"
-                src={gameImage}></img>
+                src={gameImage}
+                loading="lazy"
+                alt=""></img>
             </div>
           </div>
           <div className="flex flex-col justify-center items-center video-title">
@@ -75,6 +61,7 @@ export default function DevLog({ id }) {
                 rel="noopener noreferrer">
                 <img
                   src={anouncement}
+                loading="lazy"
                   alt="Clique para assistir ao vídeo no YouTube"
                   className="w-full max-w-lg aspect-video object-cover rounded-4xl shadow-lg 
                  transition-transform duration-300 hover:scale-105 hover:brightness-110 
@@ -116,7 +103,9 @@ export default function DevLog({ id }) {
             <div>
               <img
                 className="z-11 w-48 h-48 hover:brightness-95 transition-all -left-3 duration-300 top-[39%] scale-[1.8] absolute rounded-full"
-                src={gameImage}></img>
+                src={gameImage}
+                loading="lazy"
+                alt=""></img>
             </div>
           </div>
 
@@ -133,6 +122,7 @@ export default function DevLog({ id }) {
                 rel="noopener noreferrer">
                 <img
                   src={anouncement}
+                loading="lazy"
                   alt="Clique para assistir ao vídeo no YouTube"
                   className="w-full max-w-lg aspect-video object-cover rounded-4xl shadow-lg 
                  transition-transform duration-300 hover:scale-105 hover:brightness-110 
@@ -158,6 +148,7 @@ export default function DevLog({ id }) {
               rel="noopener noreferrer">
               <img
                 src={anouncement}
+                loading="lazy"
                 alt="Clique para assistir ao vídeo no YouTube"
                 className="w-[40rem] sm:w-[40rem] md:w-[45rem] h-96 object-cover video rounded-4xl shadow-lg"
               />
@@ -166,7 +157,7 @@ export default function DevLog({ id }) {
         </div>
       </MediaQuery>
 
-      <MediaQuery minWidth = {390} maxWidth = {759}>
+      <MediaQuery maxWidth={759}>
         <div className="flex flex-col items-center justify-center">
           <div className="text-shadow-lg text-center leading-none text-[6rem]">
             <h1 className="title text-[4.8rem] text-[var(--melon)]">
@@ -180,6 +171,7 @@ export default function DevLog({ id }) {
               rel="noopener noreferrer">
               <img
                 src={anouncement}
+                loading="lazy"
                 alt="Clique para assistir ao vídeo no YouTube"
                 className="w-auto h-auto object-cover video rounded-4xl shadow-lg"
               />

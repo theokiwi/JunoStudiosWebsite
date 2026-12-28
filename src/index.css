@@ -3,9 +3,14 @@
     padding: 0;
 }
 
+html, body {
+  overflow-x: clip;
+}
+
 @font-face {
   font-family: 'Baloo';
   src: url('/fonts/BalooChettan-Regular.ttf') format('truetype');
+  font-display: swap;
 }
 
 @import "tailwindcss";

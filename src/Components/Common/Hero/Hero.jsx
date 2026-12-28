@@ -95,7 +95,7 @@ export default function Hero() {
           </MediaQuery>
 
           {/* =================== MOBILE =================== */}
-          <MediaQuery minWidth={320} maxWidth={759}>
+          <MediaQuery maxWidth={759}>
             <h1 className="absolute top-6 left-1/2 transform -translate-x-1/2 text-shadow-lg text-center">
               Heartfelt <br />
               <span className="hero-color-diff">Indie</span> <br />
@@ -127,7 +127,7 @@ export default function Hero() {
           </div>
         </MediaQuery>
 
-        <MediaQuery minWidth={760} maxWidth={1280}>
+        <MediaQuery minWidth={760} maxWidth={1439}>
           <div className="absolute -z-20 w-full max-w-[560px] left-1/2 transform -translate-x-1/2 top-70 bluesquares-div">
             <BlueSquares
               viewBox="560 -250 1920 2000"
@@ -152,13 +152,13 @@ export default function Hero() {
           </div>
         </MediaQuery>
 
-        <MediaQuery minWidth={760} maxWidth={1280}>
+        <MediaQuery minWidth={760} maxWidth={1439}>
           <div className="juno-walking absolute w-full max-w-[360px] top-90 left-1/2 transform -translate-x-1/2 hover:brightness-95">
             <JunoWalking />
           </div>
         </MediaQuery>
 
-        <MediaQuery minWidth={320} maxWidth={759}>
+        <MediaQuery maxWidth={759}>
           <div className="absolute w-full max-w-[360px] top-60 scale-70 left-1/2 transform -translate-x-1/2 hover:brightness-95">
             <JunoWalking />
           </div>

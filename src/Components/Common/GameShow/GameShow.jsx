@@ -1,23 +1,8 @@
 import React from "react";
-import BlueSquares from "../../../Components/BlueSquares/BlueSquares.jsx";
 import Button from "@mui/material/Button";
-import KeyboardArrowDownIcon from "@mui/icons-material/KeyboardArrowDown";
 import MediaQuery from "react-responsive";
 import "./GameShow.css";
-import gameGif from '../../../assets/imgs/Game.gif'
-
-const goDown = () => {
-  const nextSection = document.getElementById("DevLog");
-
-  if (nextSection) {
-    nextSection.scrollIntoView({
-      behavior: "smooth",
-      block: "start",
-    });
-  } else {
-    console.warn("Elemento com id 'DevLog' não encontrado para rolagem.");
-  }
-};
+import gameGif from '../../../assets/imgs/Game.webp';
 
 export default function GameShow({ id }) {
   return (
@@ -28,7 +13,7 @@ export default function GameShow({ id }) {
             In<span className="hero-color-diff">coming</span>
           </h1>
           <p className="hover:brightness-95 transition-all duration-300">
-            There's nothing to be seem here yet.... but something is coming!
+            There's nothing to see here yet.... but something is coming!
             I'm working on bringing new games to life. The studio is planning to 
             be released on late 2026 and our first release will be a mobile game.
           </p>
@@ -46,6 +31,7 @@ export default function GameShow({ id }) {
         <div className="game-title w-1/2 flex items-center justify-end">
           <img
             src={gameGif}
+            loading="lazy"
             alt="Imagem representativa de videogame"
             className="hover:scale-105 hover:brightness-95 transition-all duration-300 text-shadow-lg hover:rotate-1  rounded-3xl "
           />
@@ -59,7 +45,7 @@ export default function GameShow({ id }) {
               In<span className="hero-color-diff">coming</span>
             </h1>
             <p className="mt-4 hover:brightness-95 transition-all duration-300 text-lg">
-             There's nothing to be seem here yet.... but something is coming!
+             There's nothing to see here yet.... but something is coming!
             I'm working on bringing new games to life.
             </p>
             <Button
@@ -76,7 +62,8 @@ export default function GameShow({ id }) {
           <div className="game-image w-full flex justify-center">
             <img
               src={gameGif}
-              alt="Imagem representativa de videogame"
+              loading="lazy"
+            alt="Imagem representativa de videogame"
               className="w-3/4 md:w-2/3 text-shadow-lg rounded-3xl"
             />
           </div>
@@ -84,7 +71,7 @@ export default function GameShow({ id }) {
         </div>
       </MediaQuery>
 
-      <MediaQuery minWidth={390} maxWidth={759}>
+      <MediaQuery maxWidth={759}>
         <div className="flex flex-col items-center px-4">
           <div className="w-full text-center justify-center title mb-6">
             <h1 className="text-shadow-lg text-4xl">
@@ -107,7 +94,8 @@ export default function GameShow({ id }) {
           <div className="game-image w-full flex justify-center">
             <img
               src={gameGif}
-              alt="Imagem representativa de videogame"
+              loading="lazy"
+            alt="Imagem representativa de videogame"
               className="block max-w-full w-3/4 rounded-3xl text-shadow-lg"
               style={{ marginLeft: "auto", marginRight: "auto" }}
             />
