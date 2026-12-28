@@ -8,7 +8,7 @@ This project (besides being my first project in React) is the presentation webpa
 
 ## 🖼️ Project Screenshot
 
-<img width="1909" height="976" alt="JunoStudios" src="https://github.com/user-attachments/assets/c60cf8b1-3b12-445e-b9a0-d8e14fe9f52e" />
+![Juno Studios](docs/screenshot.webp)
 
 
 ## 💻 Tech Stack
@@ -18,7 +18,6 @@ The project was built using modern front-end technologies:
 -   **React:** A JavaScript library for building user interfaces.
 -   **HTML5**
 -   **CSS3**
--   **Tailwind CSS:** A utility-first CSS framework for rapid styling.
 -   **JavaScript**
 -   **Vite:** A modern build tool for front-end development.
 -   **Node.js / npm:** For dependency and script management.
